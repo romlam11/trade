@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XAUUSD Analyzer</title>
+    <link rel="stylesheet" href="/web/styles.css">
+    <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+    <header>
+        <h1>XAUUSD Analyzer</h1>
+        <div id="tick-bar">
+            <span class="label">Bid</span><span id="bid">-</span>
+            <span class="label">Ask</span><span id="ask">-</span>
+            <span class="label">Spread</span><span id="spread">-</span>
+            <span class="label">Updated</span><span id="tick-age">-</span>
+        </div>
+    </header>
+
+    <main>
+        <section id="chart-section">
+            <div id="chart"></div>
+        </section>
+
+        <section id="panel">
+            <button id="analyze-btn">Analyze now</button>
+            <div id="analysis-status"></div>
+            <div id="analysis-result" class="hidden">
+                <div class="bars">
+                    <div class="bar-row">
+                        <span class="bar-label">Up</span>
+                        <div class="bar-track"><div id="bar-up" class="bar-fill up"></div></div>
+                        <span id="up-pct" class="bar-pct">-</span>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-label">Down</span>
+                        <div class="bar-track"><div id="bar-down" class="bar-fill down"></div></div>
+                        <span id="down-pct" class="bar-pct">-</span>
+                    </div>
+                </div>
+                <h3>Reasoning</h3>
+                <p id="reasoning"></p>
+                <h3>Key Levels</h3>
+                <ul id="key-levels"></ul>
+                <div id="usage" class="usage"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/web/app.js"></script>
+</body>
+</html>
